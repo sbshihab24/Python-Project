@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 print("Welcome To My Computer Quiz!")
 
 playing = input("Do you want to play? ")
